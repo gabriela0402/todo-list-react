@@ -5,7 +5,7 @@ Uma aplicação de lista de tarefas desenvolvida com **React.js**, permitindo ad
 ## 📸 Preview
 
 
-![Preview](./src/assets/images/)
+![Preview](./src/assets/images/preview.png)
 
 ---
 
