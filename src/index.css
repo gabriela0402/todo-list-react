@@ -1,0 +1,163 @@
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+
+  background-color: #f5f5f7;
+  background-image: url("../src/assets/images/fundoRoxo.png");
+
+  padding: 70px 20px 40px;
+}
+
+.container {
+  width: 100%;
+  max-width: 950px;
+
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  padding: 30px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  text-align: center;
+  color: #4b2fa8;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+input {
+  flex: 1;
+  padding: 14px;
+  font-size: 16px;
+
+  border: 1px solid #d5d5d5;
+  border-radius: 5px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #7b4dff;
+}
+
+button {
+  padding: 14px 20px;
+
+  background: #6c4cff;
+  color: white;
+
+  border: none;
+  border-radius: 5px;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #5535d8;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+
+  padding: 16px;
+  margin-bottom: 12px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+
+  transition: 0.2s;
+}
+
+li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.08);
+}
+
+li span {
+  flex: 1;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  body {
+    background-size: 100% 240px;
+    padding: 50px 15px 30px;
+  }
+
+  .container {
+    max-width: 90%;
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Celular */
+@media (max-width: 480px) {
+  body {
+    background-size: cover;
+    padding: 30px 10px 20px;
+  }
+
+  .container {
+    max-width: 100%;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  form button {
+    width: 100%;
+  }
+
+  li {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  li button {
+    width: 100%;
+  }
+}
