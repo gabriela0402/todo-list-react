@@ -11,11 +11,11 @@ Uma aplicação de lista de tarefas desenvolvida com **React.js**, permitindo ad
 
 ## 🚀 Funcionalidades
 
-- ✅ Adicionar novas tarefas
-- ✔️ Marcar tarefas como concluídas
-- 🗑️ Remover tarefas
-- 💾 Persistência de dados com Local Storage
-- 📱 Interface simples e responsiva
+- Adicionar novas tarefas
+- Marcar tarefas como concluídas
+- Remover tarefas
+- Persistência de dados com Local Storage
+- Interface simples e responsiva
 
 ---
 
